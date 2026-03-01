@@ -1,0 +1,11 @@
+<option value='happy'>Happy</option>
+<option value='pleased'>Pleasing</option>
+<option value='relaxed'>Relaxing</option>
+<option value='peaceful'>Peaceful</option>
+<option value='excited'>Exciting</option>
+<option value='calm'>Calm</option>
+<option value='sleepy'>Sleepy</option>
+<option value='angry'>Angry</option>
+<option value='nervous'>Nervous</option>
+<option value='bored'>Bored</option>
+<option value='sad'>Sad</option>
